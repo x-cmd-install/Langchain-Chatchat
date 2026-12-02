@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.3.1"
   latestRelease: "v0.3.1"
   latestPrerelease: ""
-  collectedAt: 2026-12-01T16:15:04Z
+  collectedAt: 2026-12-02T22:39:01Z
 timeline:
   created: 2023-03-31
   lastCommit: 2025-11-10
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2024-07-12
   lastPrerelease: 
 popularity:
-  star: 38710
+  star: 38714
   watcher: 282
   fork: 6244
   release: 31
@@ -30,7 +30,7 @@ language:
 totalBytes: 1001819
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 0
     mergedPR: 0
     openPR: 0
@@ -38,7 +38,7 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 0
     mergedPR: 0
     openPR: 0
@@ -46,7 +46,7 @@ recent:
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 0
     mergedPR: 0
     openPR: 1
@@ -54,7 +54,7 @@ recent:
     openIssue: 0
     commit: 0
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 0
     mergedPR: 0
     openPR: 7
@@ -62,7 +62,7 @@ recent:
     openIssue: 0
     commit: 0
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 0
     mergedPR: 0
     openPR: 8
@@ -70,7 +70,7 @@ recent:
     openIssue: 0
     commit: 0
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 0
     mergedPR: 5
     openPR: 14
@@ -86,7 +86,7 @@ total:
   commit: 2471
 ---
 path: /home/runner/.x-repo/github.com/chatchat-space/Langchain-Chatchat
-collectedAt: 2026-12-01T16:15:10Z
+collectedAt: 2026-12-02T22:39:13Z
 loc:
   Python:
     code: 22586
