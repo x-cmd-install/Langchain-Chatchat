@@ -36,22 +36,22 @@ Total: **24,817** lines of code across **303** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 38,727 · **Forks**: 6,238 · **Open issues**: 4,258 · **Contributors**: 167
+- **Stars**: 38,728 · **Forks**: 6,239 · **Open issues**: 4,258 · **Contributors**: 167
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 621 · **Open PRs**: 19 · **Closed issues**: 4256 · **Open issues**: 2 · **Commits**: 2471
+- **Releases**: 31 · **Merged PRs**: 621 · **Open PRs**: 20 · **Closed issues**: 4256 · **Open issues**: 2 · **Commits**: 2471
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-13 | 0 | 0 | 0 | 1 | 0 | 0 |
-| 90d | 2026-09-13 | 0 | 0 | 0 | 9 | 0 | 0 |
-| last180d | 2026-06-15 | 0 | 0 | 7 | 17 | 0 | 0 |
-| 360d | 2025-12-17 | 0 | 0 | 8 | 62 | 0 | 0 |
-| last720d | 2024-12-22 | 0 | 5 | 14 | 311 | 0 | 54 |
+| 30d | 2026-11-13 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-14 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-14 | 0 | 0 | 1 | 9 | 0 | 0 |
+| last180d | 2026-06-16 | 0 | 0 | 8 | 17 | 0 | 0 |
+| 360d | 2025-12-18 | 0 | 0 | 9 | 62 | 0 | 0 |
+| last720d | 2024-12-23 | 0 | 5 | 15 | 310 | 0 | 54 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for Langchain-Chatchat lives in the [x-cmd/install](https://git
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:31:24Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:25:11Z._
